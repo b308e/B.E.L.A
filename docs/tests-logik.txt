@@ -1,0 +1,41 @@
+
+> spesen-mobil@1.0.0 test
+> node --test --test-isolation=none tests/*.test.js
+
+✔ Sicherung erhält leere Felder, führende Nullen und Zeilen-IDs (34.120126ms)
+✔ Nur bekannte Felder, Versionen und IDs werden akzeptiert (13.039193ms)
+✔ Zu große Dateien werden vor dem Einlesen abgewiesen, ebenso falsches UTF-8 (2.136497ms)
+✔ Migration aller alten Schlüssel ohne Mutation (0.637406ms)
+✔ Import erlaubt vollständige Unicode-Zeichen und verwirft für XML ungültige Zeichen (3.189241ms)
+✔ Pflichtprüfungen in der bisherigen Reihenfolge (0.359895ms)
+✔ Sortierung ohne Änderung des Entwurfs und stabile Reihenfolge am selben Tag (13.694264ms)
+✔ Fahrt mit Datum und Ort, Firma oder Strecke (1.536457ms)
+✔ Dezimalanzeige und Pauschale entsprechen der bisherigen Maske (2.300926ms)
+✔ Texte und Daten in der Vorschau können keine zusätzlichen HTML-Elemente anlegen (2.050727ms)
+✔ Defekte Verlaufsdaten werden als übersprungen gemeldet (1.69639ms)
+✔ Tabellenausgabe akzeptiert nur lokal erzeugte PNG-Bilder (15.010868ms)
+✔ Centbeträge, Nachkommastellen, Vorzeichen und Tausender bleiben exakt (6.281115ms)
+✔ Der Kalender erkennt Schaltjahre, deutsches Kurzdatum und ISO (7.909361ms)
+✔ Bon mit Stückpreis, Rabatt, Pfand, Endsumme, Steuer und Rückgeld (16.028405ms)
+✔ Mehrzeilige Preise, getrennte Endsumme, Mengen und Steuerübersicht (1.684722ms)
+✔ Zahlungsbeträge, Netto und Zwischensummen ersetzen keine Endsumme (0.293115ms)
+✔ Widersprüche bleiben offen, geringe Sicherheit wird kenntlich gemacht (0.62052ms)
+✔ Fremdwährung, verschiedene Währungen und negative Positionen werden erhalten (6.485836ms)
+✔ Fachlicher Vergleich nutzt Tag und Centbetrag mit Zweck oder Nummer (0.89815ms)
+✔ OCR-Eingaben sind begrenzt und werden ausschließlich als Text weitergereicht (0.758709ms)
+✔ Bruttosumme inklusive Mehrwertsteuer und dicht gesetzte Euroangaben (0.926654ms)
+✔ Die Erkennung trifft alle vier schrägen Papierkanten trotz Text und Bildrauschen (214.100149ms)
+✔ Leere, dunkle, kleine und randlose Motive lösen nicht automatisch aus (126.056069ms)
+✔ Automatik verlangt fünf ruhige Bilder und mindestens eine Sekunde ohne Lücke (54.867586ms)
+✔ Viereckprüfung blockiert überkreuzte, winzige und ungültige Ausschnitte (2.417773ms)
+✔ Die perspektivische Abbildung trifft die Ecken und hält Geraden gerade (0.998502ms)
+✔ Farbmodus erhält Pixel, Graustufen verstärken Text und große Formate werden begrenzt (18.310336ms)
+✔ Import prüft Inhalt, Dateilänge, Animation, Bildgröße und JPEG-Ende vor der Decodierung (4.827647ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 672.879331

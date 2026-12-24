@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Spesen Mobil · Installation und erster Beleg</title>
+<style>
+@page {size:A4; margin:0}
+* {box-sizing:border-box}
+body {margin:0; color:#152e43; font:10.6pt/1.49 "Noto Sans",Arial,sans-serif; -webkit-print-color-adjust:exact}
+article {width:210mm; height:297mm; padding:14mm 16mm 13mm; position:relative; break-after:page}
+article:last-of-type {break-after:auto}
+header,footer,.tag {display:flex; align-items:center}
+header {justify-content:space-between; padding-bottom:6mm; border-bottom:.32mm solid #cedeeb}
+.tag {gap:3mm; color:#004b7f; font-size:14pt; font-weight:bold; letter-spacing:-.4pt}
+.tag img {width:11mm; height:11mm}
+.edition,footer {color:#516579; font-size:8.6pt}
+.edition {font-weight:bold; letter-spacing:1pt}
+h1,h2,h3,p,figure {margin:0}
+h1 {margin:8mm 0 3mm; color:#033e68; font-size:25pt; line-height:1.16; letter-spacing:-.85pt}
+.intro {font-size:11.4pt; max-width:170mm; color:#36546c}
+.cols {display:grid; grid-template-columns:104mm 62mm; gap:12mm; margin:9mm 0 6mm}
+section {position:relative; padding-left:10mm; margin-bottom:5.7mm}
+section:last-of-type {margin-bottom:0}
+h2,h3 {font-size:12.4pt; color:#064879; letter-spacing:-.25pt; line-height:1.32}
+h2 {margin-bottom:1.5mm}
+.step {position:absolute; left:0; top:-.25mm; color:#fff; background:#075b8c; font-size:9pt; font-weight:bold; width:6.7mm; height:6.7mm; text-align:center; line-height:6.7mm; border-radius:50%}
+b {font-weight:bold}
+p + p {margin-top:2mm}
+figure {text-align:center}
+.shot {width:62mm; display:block; border:1.25mm solid #173951; border-radius:5.5mm}
+figcaption {font-size:8.4pt; line-height:1.4; color:#536c80; margin:2.4mm -2mm 0}
+.note {padding:4.7mm 5.5mm; border-radius:3.3mm; background:#e9f7f3; color:#164b48}
+.note h3 {color:#066554; font-size:11.2pt; margin-bottom:1.2mm}
+.note p {font-size:10pt; line-height:1.48}
+.tip {font-size:9.6pt; color:#38536c; margin-top:4.5mm; line-height:1.45}
+footer {position:absolute; bottom:11mm; right:16mm; left:16mm; border-top:.3mm solid #cedeeb; padding-top:3mm; justify-content:space-between}
+footer strong {color:#004b7f}
+</style>
+</head>
+<body>
+<article>
+  <header><span class="tag"><img alt="" src="%%ICON%%">Spesen Mobil</span><span class="edition">HANDY-ANLEITUNG &nbsp; / &nbsp; V%%VERSION%%</span></header>
+  <main>
+    <h1>Auf dem Handy installieren</h1>
+    <p class="intro">Du brauchst die interne HTTPS-Adresse der App. Wenn dir nur das ZIP vorliegt, muss die IT zuerst den Ordner <b>dist</b> geschützt bereitstellen.</p>
+    <div class="cols">
+      <div>
+        <section>
+          <span class="step">1</span>
+          <h2>App im Browser öffnen</h2>
+          <p>Öffne die Adresse in einem normalen Browserfenster. Lass die Seite geöffnet, bis oben <b>Offline bereit</b> erscheint. Die App lädt etwa 6,1 MB.</p>
+        </section>
+        <section>
+          <span class="step">2</span>
+          <h2>Entwurf sichern</h2>
+          <p>Falls du schon Daten eingetragen hast, wähle <b>Entwurf &amp; Sicherung</b> und <b>JSON sichern</b>. Die installierte App kann einen eigenen Speicher verwenden.</p>
+        </section>
+        <section>
+          <span class="step">3</span>
+          <h2>Zum Startbildschirm hinzufügen</h2>
+          <p><b>Android mit Chrome</b><br>Tippe auf <b>App installieren</b> und bestätige. Alternativ findest du die Funktion im Chrome-Menü unter <b>Zum Startbildschirm hinzufügen</b>.</p>
+          <p><b>iPhone mit Safari</b><br>Tippe auf <b>Teilen</b> und dann auf <b>Zum Home-Bildschirm</b>. Aktiviere, falls angeboten, <b>Als Web-App öffnen</b>. Tippe auf <b>Hinzufügen</b>.</p>
+        </section>
+        <section>
+          <span class="step">4</span>
+          <h2>Über das Symbol starten</h2>
+          <p>Öffne <b>Spesen</b> mit Verbindung. Warte erneut auf <b>Offline bereit</b>. Unter <b>Sicherung laden</b> kannst du bei Bedarf den gesicherten Stand einlesen.</p>
+        </section>
+      </div>
+      <figure><img class="shot" alt="Status Offline bereit in der App-Info" src="%%START%%"><figcaption>Tippe auf die Statuszeile, um die App-Info zu öffnen.</figcaption></figure>
+    </div>
+    <aside class="note"><h3>Jetzt ohne Internet testen</h3><p>Speichere zuerst <b>Testbon.png</b> aus dem Ordner <b>Handbuch</b> auf dem Handy. Schließe die App, schalte WLAN und Mobilfunk aus und öffne sie über das neue Symbol. Auf Seite 2 geht es mit dem Testbon weiter.</p></aside>
+    <p class="tip"><b>Falls „Nur online“ erscheint</b> &nbsp; Prüfe die HTTPS-Adresse und den Browserspeicher. Ein Doppelklick auf die HTML-Datei reicht für die Installation nicht aus.</p>
+  </main>
+  <footer><span>Interne Abnahme &nbsp; · &nbsp; Nur mit Testdaten verwenden</span><strong>01 &nbsp; / &nbsp; 02</strong></footer>
+</article>
+
+<article>
+  <header><span class="tag"><img alt="" src="%%ICON%%">Spesen Mobil</span><span class="edition">ERSTER BELEG &nbsp; / &nbsp; V%%VERSION%%</span></header>
+  <main>
+    <h1>Einen Beleg erfassen und prüfen</h1>
+    <p class="intro">Mit dem künstlichen Testbon kannst du den ganzen Scanablauf im Flugmodus durchspielen. Die Texterkennung läuft auf deinem Gerät.</p>
+    <div class="cols">
+      <div>
+        <section>
+          <span class="step">1</span>
+          <h2>Testbild auswählen</h2>
+          <p>Tippe unter <b>2. Spesen lt. Beleg</b> auf <b>Beleg scannen</b>. Öffne über <b>Foto auswählen</b> die Datei <b>Testbon.png</b>.</p>
+          <p>Für einen Papierbeleg wähle <b>Kamera starten</b>. Gib die Kamera frei und halte das Handy ruhig über den Bon. Du kannst auch selbst auslösen.</p>
+        </section>
+        <section>
+          <span class="step">2</span>
+          <h2>Ausschnitt korrigieren</h2>
+          <p>Ziehe die vier Punkte an die Ecken. Drehe das Bild bei Bedarf. Tippe auf <b>Scan erstellen</b> und <b>Text erkennen</b>.</p>
+        </section>
+        <section>
+          <span class="step">3</span>
+          <h2>Vorschläge mit dem Bon vergleichen</h2>
+          <p>Auf dem Testbon stehen <b>TESTMARKT</b>, <b>14.12.2026</b> und <b>5,70 Euro</b>. Berichtige abweichende Werte vor der Übernahme.</p>
+          <p>Die laufende Belegnummer und die aufgedruckte Bonnummer <b>072</b> sind getrennt. Excel kann führende Nullen entfernen.</p>
+        </section>
+        <section>
+          <span class="step">4</span>
+          <h2>Eintrag übernehmen</h2>
+          <p>Tippe auf <b>Als Spese übernehmen</b>. Warte auf <b>Auf diesem Gerät gespeichert</b>. Öffne die App erneut und kontrolliere, ob die Position erhalten ist.</p>
+        </section>
+      </div>
+      <figure><img class="shot" alt="Prüfansicht des Testbons über 5,70 Euro" src="%%SCAN%%"><figcaption>Die vier Felder bleiben bis zur Bestätigung bearbeitbar.</figcaption></figure>
+    </div>
+    <aside class="note"><h3>Vor dem Export</h3><p>Vervollständige alle Zeilen und Pflichtfelder. Prüfe die Summe in der Vorschau und unterschreibe nach einem Neustart erneut. Für die bisherige Vorlage der Buchhaltung wähle <b>Excel Legacy</b>. Entferne die Testposition vor einer echten Abrechnung.</p></aside>
+    <p class="tip"><b>Belegbilder separat sichern</b> &nbsp; Wähle im Scanergebnis bei Bedarf <b>Original speichern</b> oder <b>Scan speichern</b>. Die JSON-Sicherung enthält weder Bilder noch die Unterschrift. Sie enthält vertrauliche Angaben im Klartext.</p>
+  </main>
+  <footer><span>Interne Abnahme &nbsp; · &nbsp; Nur mit Testdaten verwenden</span><strong>02 &nbsp; / &nbsp; 02</strong></footer>
+</article>
+</body>
+</html>

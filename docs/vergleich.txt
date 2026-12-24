@@ -1,0 +1,4 @@
+Spesenabrechnung_Test_Person.xlsx identische Inhalte außer separat gezeichneter Signatur
+Spesenabrechnung_Test_Person_Legacy.xlsx identische Inhalte außer separat gezeichneter Signatur
+Spesenabrechnung_Test_Person.html identischer HTML-Text außer Signaturbild und zusätzlicher geprüfter CSP
+Spesenabrechnung_Test_Person.pdf mittlere absolute Farbabweichung je Kanal 0.32 von 255

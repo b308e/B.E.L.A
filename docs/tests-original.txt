@@ -1,0 +1,16 @@
+test_vorlagen (test_original.Quellen.test_vorlagen) ... ok
+test_bekannte_differenz_unvollstaendige_zeile (test_original.Smartphone.test_bekannte_differenz_unvollstaendige_zeile) ... ok
+test_entwurf (test_original.Smartphone.test_entwurf) ... ok
+test_excel (test_original.Smartphone.test_excel) ... ok
+test_excel_grenzen (test_original.Smartphone.test_excel_grenzen) ... ok
+test_exportpflichten (test_original.Smartphone.test_exportpflichten) ... ok
+test_legacy (test_original.Smartphone.test_legacy) ... ok
+test_mobilbreiten (test_original.Smartphone.test_mobilbreiten) ... ok
+test_pdf (test_original.Smartphone.test_pdf) ... ok
+test_speicher_reset (test_original.Smartphone.test_speicher_reset) ... ok
+test_vorschau_und_html (test_original.Smartphone.test_vorschau_und_html) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 44.216s
+
+OK

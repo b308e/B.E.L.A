@@ -1,0 +1,37 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Spesen</title>
+  <defs>
+    <linearGradient id="blue" x1="0" x2="0.74" y1="0" y2="1">
+      <stop stop-color="#048ac7"/>
+      <stop offset="0.62" stop-color="#005c99"/>
+      <stop offset="1" stop-color="#003b6b"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0.25" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#ddf3ff"/>
+    </linearGradient>
+    <linearGradient id="teal" x2="0.7" y2="1">
+      <stop stop-color="#2edecc"/>
+      <stop offset="1" stop-color="#00aa96"/>
+    </linearGradient>
+    <clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath>
+    <path id="receipt" d="M106 413V109q0-34 34-34h207q34 0 34 34v304l-34-21-35 21-34-21-34 21-35-21-34 21-35-21z"/>
+  </defs>
+  <g clip-path="url(#tile)">
+    <path fill="url(#blue)" d="M0 0h512v512H0z"/>
+    <path fill="#fff" opacity=".055" d="M0 0h512Q357 98 0 173z"/>
+    <path fill="#011d4b" opacity=".13" d="M512 260v252H0Q338 405 512 260"/>
+    <g id="mark">
+      <use xlink:href="#receipt" y="12" fill="#002e61" opacity=".38"/>
+      <use xlink:href="#receipt" fill="url(#paper)"/>
+      <g fill="none" stroke="#005b97" stroke-width="17" stroke-linecap="round">
+        <path d="M229 134c-80-32-82 123 0 88M153 167h58m-58 24h52"/>
+        <path d="M273 160h58m-58 37h40" stroke="#73b9da"/>
+        <path d="M157 275h166m-166 46h72"/>
+      </g>
+      <circle cx="360" cy="355" r="95" fill="#004e85"/>
+      <circle cx="360" cy="355" r="82" fill="url(#teal)"/>
+      <path d="m318 355 29 28 56-59" fill="none" stroke="white" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

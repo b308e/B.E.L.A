@@ -1,0 +1,53 @@
+export const pwaLabels = {
+  de: {
+    pwaInfo:'App-Info', pwaInstall:'App installieren', pwaCheck:'Nach Updates suchen',
+    pwaRetry:'Erneut versuchen', pwaRepair:'Offline-Dateien reparieren',
+    pwaAndroid:'In Chrome im Menü ⋮ auf „App installieren“ oder „Zum Startbildschirm hinzufügen“ tippen.',
+    pwaIphone:'In Safari „Teilen“ und „Zum Home-Bildschirm“ wählen. „Als Web-App öffnen“ aktivieren, falls angezeigt.',
+    pwaFirst:'Sichere deinen Entwurf vor der Installation als JSON. Die App kann einen eigenen Speicher haben. Öffne sie zuerst online und warte auf „Offline bereit“.',
+    pwaPreparing:'Offline einrichten …', pwaPreparingText:'Die App lädt und prüft die Dateien für Scanner, Texterkennung und Exporte. Lass die Seite geöffnet.',
+    pwaReady:'Offline bereit', pwaOffline:'Offline aktiv',
+    pwaReadyText:'Formular, Scanner, Texterkennung und Exporte funktionieren ohne Internet. Zum Versenden der E-Mail brauchst du eine Verbindung.',
+    pwaUnavailable:'Nur online', pwaUnavailableText:'Öffne die App über HTTPS oder localhost in einem Browser, der Service Worker und lokalen Speicher erlaubt.',
+    pwaFailed:'Offline nicht bereit', pwaFailedText:'Die Einrichtung ist fehlgeschlagen. Prüfe Verbindung und freien Speicher und versuche es noch einmal.',
+    pwaIncomplete:'Offline-Dateien fehlen', pwaIncompleteText:'Verbinde das Gerät mit dem Internet und repariere die Dateien. Sichere deinen Entwurf vor dem Schließen als JSON.',
+    pwaChecking:'Prüfung läuft …', pwaCheckingText:'Die App prüft die Offline-Dateien und sucht nach einer neuen Version.',
+    pwaUpdating:'Update wird geladen …', pwaUpdatingText:'Du kannst weiterarbeiten. Das Update wird separat geprüft.',
+    pwaWaiting:'Update bereit', pwaWaitingText:'Warte, bis dein Entwurf gespeichert ist. Übernimm offene Scans und sichere benötigte Bilder. Schließe alle Fenster und Tabs der App. Warte einige Sekunden und öffne die App neu. Unterschreibe danach erneut.',
+    pwaLatest:'Die App ist aktuell.', pwaUpdateFailed:'Update fehlgeschlagen. Die bisherige Version bleibt aktiv.'
+  },
+  en: {
+    pwaInfo:'App info', pwaInstall:'Install app', pwaCheck:'Check for updates',
+    pwaRetry:'Try again', pwaRepair:'Repair offline files',
+    pwaAndroid:'In Chrome, open the ⋮ menu and tap “Install app” or “Add to Home screen”.',
+    pwaIphone:'In Safari, choose “Share” and “Add to Home Screen”. Enable “Open as Web App” if available.',
+    pwaFirst:'Back up your draft as JSON before installing. The app may use separate storage. Open it online first and wait for “Ready offline”.',
+    pwaPreparing:'Preparing offline use …', pwaPreparingText:'The app is downloading and checking the scanner, OCR and export files. Keep this page open.',
+    pwaReady:'Ready offline', pwaOffline:'Working offline',
+    pwaReadyText:'The form, scanner, text recognition and exports work offline. Sending email requires an internet connection.',
+    pwaUnavailable:'Online only', pwaUnavailableText:'Open the app over HTTPS or localhost in a browser that allows service workers and local storage.',
+    pwaFailed:'Offline setup failed', pwaFailedText:'Check your connection and free space, then try again.',
+    pwaIncomplete:'Offline files missing', pwaIncompleteText:'Connect to the internet and repair the files. Back up your draft as JSON before closing.',
+    pwaChecking:'Checking …', pwaCheckingText:'Checking offline files and looking for a new version.',
+    pwaUpdating:'Downloading update …', pwaUpdatingText:'You can keep working while the app checks the update.',
+    pwaWaiting:'Update ready', pwaWaitingText:'Wait for the draft to be saved. Confirm pending scans and save any images you need. Close all app windows and tabs. Wait a few seconds, reopen the app and sign again.',
+    pwaLatest:'The app is up to date.', pwaUpdateFailed:'Update failed. The previous version is still active.'
+  },
+  ru: {
+    pwaInfo:'О приложении', pwaInstall:'Установить', pwaCheck:'Проверить обновления',
+    pwaRetry:'Повторить', pwaRepair:'Восстановить файлы',
+    pwaAndroid:'В меню ⋮ браузера Chrome нажмите «Установить приложение» или «Добавить на главный экран».',
+    pwaIphone:'В Safari выберите «Поделиться» и «На экран Домой». Включите «Открывать как веб-приложение», если есть такой выбор.',
+    pwaFirst:'Перед установкой сохраните копию черновика в JSON. У приложения может быть отдельное хранилище. Сначала откройте его с интернетом и дождитесь сообщения «Готово к работе офлайн».',
+    pwaPreparing:'Подготовка …', pwaPreparingText:'Приложение загружает и проверяет файлы сканера, распознавания и экспорта. Оставьте страницу открытой.',
+    pwaReady:'Готово к работе офлайн', pwaOffline:'Работа офлайн',
+    pwaReadyText:'Форма, сканер, распознавание текста и экспорт работают без интернета. Для отправки письма нужно подключение.',
+    pwaUnavailable:'Только онлайн', pwaUnavailableText:'Откройте приложение через HTTPS или localhost в браузере с поддержкой Service Worker и локального хранилища.',
+    pwaFailed:'Нет офлайн-режима', pwaFailedText:'Не удалось загрузить файлы. Проверьте подключение и свободное место и повторите попытку.',
+    pwaIncomplete:'Не хватает файлов', pwaIncompleteText:'Подключитесь к интернету и восстановите файлы. Перед закрытием сохраните копию черновика в JSON.',
+    pwaChecking:'Проверка …', pwaCheckingText:'Приложение проверяет файлы и ищет обновления.',
+    pwaUpdating:'Идёт обновление …', pwaUpdatingText:'Во время проверки обновления можно продолжать работу.',
+    pwaWaiting:'Обновление готово', pwaWaitingText:'Дождитесь сохранения черновика. Подтвердите сканы и сохраните нужные изображения. Закройте все окна и вкладки приложения. Через несколько секунд откройте его снова и поставьте подпись заново.',
+    pwaLatest:'Установлена последняя версия.', pwaUpdateFailed:'Ошибка обновления. Предыдущая версия по-прежнему работает.'
+  }
+};

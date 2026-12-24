@@ -1,0 +1,86 @@
+[
+  {
+    "name": "giflib",
+    "version": "fa37672085ce4b3d62c51627ab3c8cf2dda8009a",
+    "license": "MIT",
+    "url": "https://github.com/mirrorer/giflib/tree/fa37672085ce4b3d62c51627ab3c8cf2dda8009a"
+  },
+  {
+    "name": "leptonica",
+    "version": "4af068b56a9674da915debea4ed7e1b9885b17e8",
+    "license": "BSD-2-Clause",
+    "url": "https://github.com/DanBloomberg/leptonica/tree/4af068b56a9674da915debea4ed7e1b9885b17e8"
+  },
+  {
+    "name": "libjpeg",
+    "version": "6c0fcb8ddee365e7abc4d332662b06900612e923",
+    "license": "IJG",
+    "url": "https://github.com/LuaDist/libjpeg/tree/6c0fcb8ddee365e7abc4d332662b06900612e923"
+  },
+  {
+    "name": "libpng",
+    "version": "a37d4836519517bdce6cb9d956092321eca3e73b",
+    "license": "Libpng",
+    "url": "https://github.com/glennrp/libpng/tree/a37d4836519517bdce6cb9d956092321eca3e73b"
+  },
+  {
+    "name": "libtiff",
+    "version": "b51bb157123264e26d34c09cc673d213aea61fc7",
+    "license": "libtiff",
+    "url": "https://gitlab.com/libtiff/libtiff/-/tree/b51bb157123264e26d34c09cc673d213aea61fc7"
+  },
+  {
+    "name": "libwebp",
+    "version": "20ef03ee351d4ff03fc5ff3ec4804a879d1b9d5c",
+    "license": "BSD-3-Clause",
+    "url": "https://github.com/webmproject/libwebp/tree/20ef03ee351d4ff03fc5ff3ec4804a879d1b9d5c"
+  },
+  {
+    "name": "openlibm",
+    "version": "ae2d91698508701c83cab83714d42a1146dccf85",
+    "license": "OpenLibm (MIT, BSD, ISC und weitere Hinweise)",
+    "url": "https://github.com/JuliaMath/openlibm/tree/ae2d91698508701c83cab83714d42a1146dccf85"
+  },
+  {
+    "name": "tesseract",
+    "version": "2a9c1c49c360462733c386d2a44fcd22c4e21411",
+    "license": "Apache-2.0",
+    "url": "https://github.com/Balearica/tesseract/tree/2a9c1c49c360462733c386d2a44fcd22c4e21411"
+  },
+  {
+    "name": "zlib",
+    "version": "21767c654d31d2dccdde4330529775c6c5fd5389",
+    "license": "Zlib",
+    "url": "https://github.com/madler/zlib/tree/21767c654d31d2dccdde4330529775c6c5fd5389"
+  },
+  {
+    "name": "Emscripten",
+    "version": "4.0.15",
+    "license": "MIT",
+    "url": "https://github.com/emscripten-core/emscripten/tree/4.0.15"
+  },
+  {
+    "name": "musl",
+    "version": "Emscripten 4.0.15",
+    "license": "MIT und weitere Hinweise",
+    "url": "https://github.com/emscripten-core/emscripten/tree/4.0.15/system/lib/libc/musl"
+  },
+  {
+    "name": "compiler-rt",
+    "version": "Emscripten 4.0.15",
+    "license": "Apache-2.0 WITH LLVM-exception",
+    "url": "https://github.com/emscripten-core/emscripten/tree/4.0.15/system/lib/compiler-rt"
+  },
+  {
+    "name": "libcxx",
+    "version": "Emscripten 4.0.15",
+    "license": "Apache-2.0 WITH LLVM-exception",
+    "url": "https://github.com/emscripten-core/emscripten/tree/4.0.15/system/lib/libcxx"
+  },
+  {
+    "name": "libcxxabi",
+    "version": "Emscripten 4.0.15",
+    "license": "Apache-2.0 WITH LLVM-exception",
+    "url": "https://github.com/emscripten-core/emscripten/tree/4.0.15/system/lib/libcxxabi"
+  }
+]

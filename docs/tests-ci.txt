@@ -1,0 +1,68 @@
+
+> spesen-mobil@1.0.0 test:ci
+> python3 tools/ci.py
+
+
+> spesen-mobil@1.0.0 build
+> node tools/build.mjs && tailwindcss -i css/app.css -o dist/css/app.css --minify && node tools/pwa.mjs
+
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+Rebuilding...
+
+Done in 601ms.
+Offline-Paket 1.0.0 594c3541750a1816320801a2 54 Dateien, 6002475 Bytes
+
+> spesen-mobil@1.0.0 licenses
+> python3 tools/licenses.py
+
+136 Lockfile-Einträge, 135 Paketversionen
+{'MIT': 121, 'ISC': 7, 'Apache-2.0': 4, 'MIT AND Zlib': 2, 'BSD-3-Clause': 1}
+test_import_abgelehnt (test_storage.Fehlerfall.test_import_abgelehnt) ... ok
+test_schreibabbruch_behaelt_letzten_stand (test_storage.Fehlerfall.test_schreibabbruch_behaelt_letzten_stand) ... ok
+test_migration_einmalig_und_loeschen (test_storage.Migration.test_migration_einmalig_und_loeschen) ... ok
+test_manuell_und_backup_bei_gesperrtem_speicher (test_storage.OhneSpeicher.test_manuell_und_backup_bei_gesperrtem_speicher) ... ok
+test_backup_import_ruecksicherung (test_storage.Speicher.test_backup_import_ruecksicherung) ... ok
+test_daten_als_text (test_storage.Speicher.test_daten_als_text) ... ok
+test_entwurf_und_reset (test_storage.Speicher.test_entwurf_und_reset) ... ok
+test_fremde_und_defekte_dateien (test_storage.Speicher.test_fremde_und_defekte_dateien) ... ok
+test_konflikt_zweiter_tab (test_storage.Speicher.test_konflikt_zweiter_tab) ... ok
+test_autoaufnahme_und_duplikat (test_scanner.Scanner.test_autoaufnahme_und_duplikat) ... ok
+test_beschaedigte_dateien_und_manueller_zuschnitt (test_scanner.Scanner.test_beschaedigte_dateien_und_manueller_zuschnitt) ... ok
+test_grosses_foto_mit_exif_ausrichtung (test_scanner.Scanner.test_grosses_foto_mit_exif_ausrichtung) ... ok
+test_import_korrektur_und_original (test_scanner.Scanner.test_import_korrektur_und_original) ... ok
+test_kamera_verweigert_und_ausfall (test_scanner.Scanner.test_kamera_verweigert_und_ausfall) ... ok
+test_kamerawechsel_automatik_aus_und_verlassen (test_scanner.Scanner.test_kamerawechsel_automatik_aus_und_verlassen) ... ok
+test_spaete_freigabe_und_hintergrund (test_scanner.Scanner.test_spaete_freigabe_und_hintergrund) ... ok
+test_vorschau_bleibt_getrennt_vom_entwurf (test_scanner.Scanner.test_vorschau_bleibt_getrennt_vom_entwurf) ... ok
+test_abbruch_und_fehlendes_modell (test_ocr.Texterkennung.test_abbruch_und_fehlendes_modell) ... ok
+test_automatische_kamera_bis_zur_uebernahme (test_ocr.Texterkennung.test_automatische_kamera_bis_zur_uebernahme) ... ok
+test_duplikat_und_folgescan (test_ocr.Texterkennung.test_duplikat_und_folgescan) ... ok
+test_echter_worker_korrektur_und_entwurf (test_ocr.Texterkennung.test_echter_worker_korrektur_und_entwurf) ... ok
+test_fremdwaehrung_und_ungueltige_eingaben (test_ocr.Texterkennung.test_fremdwaehrung_und_ungueltige_eingaben) ... ok
+test_leeres_bild_und_mobilansichten (test_ocr.Texterkennung.test_leeres_bild_und_mobilansichten) ... ok
+test_textkorrektur_und_sichere_ausgabe (test_ocr.Texterkennung.test_textkorrektur_und_sichere_ausgabe) ... ok
+test_abgebrochenes_update_bestehende_version_bleibt (test_pwa.Mobil.test_abgebrochenes_update_bestehende_version_bleibt) ... ok
+test_browser_komplett_neu_starten_ohne_netz (test_pwa.Mobil.test_browser_komplett_neu_starten_ohne_netz) ... ok
+test_defekter_erststart_und_erneuter_versuch (test_pwa.Mobil.test_defekter_erststart_und_erneuter_versuch) ... ok
+test_gesperrter_offlinespeicher_manuell_nutzbar (test_pwa.Mobil.test_gesperrter_offlinespeicher_manuell_nutzbar) ... ok
+test_installationsdialog_sprachen_und_startbildschirm (test_pwa.Mobil.test_installationsdialog_sprachen_und_startbildschirm) ... ok
+test_manifest_symbole_und_cacheumfang (test_pwa.Mobil.test_manifest_symbole_und_cacheumfang) ... ok
+test_offline_neustart_erster_scan_ocr_und_export (test_pwa.Mobil.test_offline_neustart_erster_scan_ocr_und_export) ... ok
+test_reparatur_nur_fehlender_datei (test_pwa.Mobil.test_reparatur_nur_fehlender_datei) ... ok
+test_schutzregeln_und_header (test_pwa.Mobil.test_schutzregeln_und_header) ... ok
+test_update_mit_zwei_fenstern_und_entwurf (test_pwa.Mobil.test_update_mit_zwei_fenstern_und_entwurf) ... ok
+test_mail_nur_ein_empfaenger (test_security.Schutz.test_mail_nur_ein_empfaenger) ... ok
+test_manipulierte_vorlagen_vor_worker_abgewiesen (test_security.Schutz.test_manipulierte_vorlagen_vor_worker_abgewiesen) ... ok
+test_nur_text_in_beiden_excel_ausgaben (test_security.Schutz.test_nur_text_in_beiden_excel_ausgaben) ... ok
+test_vorschau_export_und_aufraeumen (test_security.Schutz.test_vorschau_export_und_aufraeumen) ... ok
+test_mobilbreiten (test_original.Smartphone.test_mobilbreiten) ... ok
+test_vorschau_und_html (test_original.Smartphone.test_vorschau_und_html) ... ok
+test_entwurf (test_original.Smartphone.test_entwurf) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 111.462s
+
+OK
