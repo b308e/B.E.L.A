@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.traineddata binary
+/licenses/ocr/* -text
+/licenses/sources/*-LICENSE -text

@@ -1,0 +1,27 @@
+{
+  "name": "spesen-mobil",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs && tailwindcss -i css/app.css -o dist/css/app.css --minify && node tools/pwa.mjs",
+    "start": "python3 tools/serve.py",
+    "test": "node --test --test-isolation=none tests/*.test.js",
+    "lint": "python3 tools/lint.py",
+    "licenses": "python3 tools/licenses.py",
+    "test:ci": "python3 tools/ci.py",
+    "package": "python3 tools/release.py",
+    "guide": "python3 tools/guide.py"
+  },
+  "dependencies": {
+    "html2canvas": "1.0.0",
+    "html2pdf.js": "0.14.0",
+    "jszip": "3.10.1",
+    "signature_pad": "4.1.7",
+    "tesseract.js-core": "7.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "tailwindcss": "3.4.17"
+  }
+}
