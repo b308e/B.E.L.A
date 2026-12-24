@@ -14,7 +14,7 @@
     "guide": "python3 tools/guide.py"
   },
   "dependencies": {
-    "html2canvas": "1.0.0",
+    "html2canvas": "1.4.1",
     "html2pdf.js": "0.14.0",
     "jszip": "3.10.1",
     "signature_pad": "4.1.7",
